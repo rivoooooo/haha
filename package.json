@@ -1,0 +1,17 @@
+{
+  "name": "haha",
+  "private": true,
+  "version": "0.0.1",
+  "author": {
+    "name": "rivo"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:h5": "turbo run dev:h5",
+    "dev:weapp": "turbo run dev:mp-weixin"
+  },
+  "packageManager": "pnpm@11.0.0-beta.2"
+}
